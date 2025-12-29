@@ -1,81 +1,48 @@
 """
 Model and client configuration helpers for the RAG system.
 
-This module defines constants for supported model names and provides a factory class (`LLMClient`)
-to instantiate appropriate clients for base chat or RAG flows using Groq and LlamaIndex.
+This module provides a factory class (`LLMClient`) to instantiate appropriate clients 
+for base chat or RAG flows using Local Ollama integrations.
 """
-import groq
-from llama_index.llms.groq import Groq
+from llama_index.llms.ollama import Ollama
 from typing import Literal
-from src.config import GROQ_API_KEY
+from src.config import Config
 
-# Model constants via Groq
-GPT_OSS_20B = "openai/gpt-oss-20b"                              # 8k token context window
-GPT_OSS_120B = "openai/gpt-oss-120b"                            # 8k
-LLAMA_3_1_8B = "llama-3.1-8b-instant"                           # 6k
-LLAMA_3_3_70B = "llama-3.3-70b-versatile"                       # 12k
-LLAMA_4_SCOUT_17B = "meta-llama/llama-4-scout-17b-16e-instruct" # 30k
-KIMI_K2 = "moonshotai/kimi-k2-instruct"                         # 10k
-QWEN_3_32B = "qwen/qwen3-32b"                                   # 6k
-DEFAULT_EMBED_MODEL = "BAAI/bge-small-en"
+# --- LOCAL MODEL CONSTANTS ---
+# These keys are kept for compatibility with your frontend dropdowns,
+# but they will all map to your local model.
+QWEN2_05B = "qwen2:0.5b"
+DEFAULT_LOCAL_MODEL = "qwen2:0.5b"
 
 class LLMClient:
     """
-    Factory for obtaining LLM clients based on task type.
-
-    Provides methods to instantiate clients for either direct chat completions ("base" task)
-    or RAG pipelines ("rag" task) using Groq and LlamaIndex integrations.
-
-    Attributes:
-        task (Literal["base", "rag"]): The type of task for which to instantiate a client. Defaults to "rag".
+    Factory for obtaining Local LLM clients.
     """
-    task: Literal["base", "rag"] = "rag"
-
-    def get_groq(self):
-        """
-        Instantiate and return a Groq SDK client.
-
-        Uses the configured `GROQ_API_KEY` to initialize a client for direct chat completions.
-
-        Returns:
-            groq.Groq: A configured Groq SDK client instance.
-        """
-        return groq.Groq(api_key=GROQ_API_KEY)
-
-    def get_groq_from_llama_index(self, model: str):
-        """
-        Return a LlamaIndex `Groq` LLM wrapper for a specific model.
-
-        Initializes a LlamaIndex-compatible Groq client for use in RAG pipelines.
-
-        Args:
-            model (str): The model identifier to use (e.g., "llama-3.3-70b-versatile").
-
-        Returns:
-            llama_index.llms.groq.Groq: A configured LlamaIndex Groq LLM instance.
-        """
-        return Groq(model, GROQ_API_KEY)
     
-    def map_task_to_client(self, task: str, model: str):
+    @staticmethod
+    def get_client(model_name: str = DEFAULT_LOCAL_MODEL):
         """
-        Map a task name to the appropriate client instantiation method.
-
-        Selects the correct client (Groq SDK or LlamaIndex Groq) based on the task type
-        and returns an instance of the client.
+        Instantiate and return a Local Ollama client.
 
         Args:
-            task (str): The task type ("base" or "rag").
-            model (str): The model identifier to use for the "rag" task.
-
+            model_name (str): The model tag to use (e.g., "qwen2:0.5b").
+        
         Returns:
-            Any: An instance of a model client (Groq SDK or LlamaIndex Groq wrapper).
-
-        Raises:
-            KeyError: If an invalid task type is provided.
+            Ollama: A configured LlamaIndex Ollama client instance.
         """
-        task_map = {
-            "base": self.get_groq,
-            "rag": self.get_groq_from_llama_index
-        }
-        client = task_map.get(task)
-        return client(model)
+        # Ensure we are using the correct local model name even if frontend sends "llama-3.3-70b"
+        target_model = DEFAULT_LOCAL_MODEL
+        
+        return Ollama(
+            model=target_model, 
+            base_url=Config.OLLAMA_BASE_URL, # Ensure this is added to src/config.py
+            request_timeout=300.0,           # Extra time for CPU processing
+            temperature=0.1,                 # Low temperature for factual RAG
+            num_ctx=2048,                    # Reduced context window for faster processing
+            num_predict=300,                 # Limit max tokens generated
+            repeat_penalty=1.1               # Prevent repetition
+        )
+
+    # Simplified Task Mapper (All tasks go to the same local model)
+    def map_task_to_client(self, task: str, model: str):
+        return self.get_client(model)

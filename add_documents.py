@@ -30,9 +30,9 @@ def add_documents(file_paths, chat_uid="test-docs"):
     """
     # Check if backend is running
     try:
-        health_response = requests.get("http://localhost:5000/health")
+        health_response = requests.get("http://localhost:5001/health")
         if health_response.status_code != 200:
-            print("❌ Backend is not responding. Make sure it's running with: uvicorn app:app --port 5000 --reload")
+            print("❌ Backend is not responding. Make sure it's running with: uvicorn app:app --port 5001 --reload")
             return False
     except Exception as e:
         print(f"❌ Cannot connect to backend: {e}")
@@ -58,7 +58,7 @@ def add_documents(file_paths, chat_uid="test-docs"):
     # Upload and index files
     try:
         response = requests.post(
-            "http://localhost:5000/index",
+            "http://localhost:5001/index",
             data={"chat_uid": chat_uid},
             files=files_data,
             timeout=60
@@ -95,10 +95,10 @@ def test_query(chat_uid, question="What is this document about?"):
     
     try:
         response = requests.post(
-            "http://localhost:5000/chat",
+            "http://localhost:5001/chat",
             json={
                 "query": question,
-                "model": "llama-3.3-70b-versatile",
+                "model": "qwen2:0.5b",
                 "chat_uid": chat_uid,
                 "chatbot_name": "TestBot"
             },

@@ -132,7 +132,7 @@ def qa_engine(model, index: VectorStoreIndex, query, temperature=0.1):
         Any: A LlamaIndex response object containing the answer and source nodes.
     """
     llm_rag_client = Groq(model, GROQ_API_KEY, temperature=temperature)
-    query_engine = index.as_query_engine(llm_rag_client, similarity_top_k=5)
+    query_engine = index.as_query_engine(llm_rag_client, similarity_top_k=1)
     return query_engine.query(query)
 
 if __name__=="__main__":

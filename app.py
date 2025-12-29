@@ -11,17 +11,48 @@ Endpoints:
 - `POST /index`: Uploads files, generates, and stores vector embeddings in ChromaDB using a unique `chat_uid`.
 - `POST /chat`: Streams a chat response grounded in previously indexed embeddings for a given `chat_uid`.
 """
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
+
+import tempfile
 from src.helpers import *
-from fastapi import FastAPI
-from fastapi.responses import JSONResponse
+from fastapi import FastAPI, Form, UploadFile, Request
+from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.middleware.cors import CORSMiddleware
+from typing import List, Optional
+from llama_index.core import SimpleDirectoryReader
 
 app = FastAPI()
 app_state: TempAppState = app.state
 app_state.chat_memory = None  # For prototyping only - not suitable for production
 
+# Add CORS middleware to allow requests from Streamlit frontend
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # In production, replace with specific origins
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 @app.get("/status")
 async def status():
     return {"status": "ok"}
+
+@app.post("/cache/clear")
+async def clear_cache(chat_uid: Optional[str] = None):
+    """
+    Clear query cache, optionally for a specific chat_uid.
+    
+    Args:
+        chat_uid (str, optional): If provided, clears cache only for this chat_uid.
+    """
+    from src.helpers import clear_query_cache
+    clear_query_cache(chat_uid)
+    return JSONResponse(
+        content={"status": f"Cache cleared for {chat_uid if chat_uid else 'all chats'}"},
+        status_code=200
+    )
 
 @app.get('/health')
 async def health_check():
@@ -125,11 +156,11 @@ async def generate(
     logger.info(f"""The user's query is: {query["query"]}""")
     
     try:
-        response = generate_response(
+        response = await generate_response(
             query["query"], query["chat_uid"], query["model"], 
             chatbot_name=query["chatbot_name"], app_state=app.state
         )
-        return StreamingResponse(content=response)
+        return response
 
     except Exception as e:
         exception = traceback.format_exc()
@@ -145,9 +176,10 @@ if __name__=="__main__":
     """
     Entry point for running the FastAPI application using Uvicorn.
 
-    Starts the server on host `0.0.0.0` and port `5000` with auto-reload enabled for development.
+    Starts the server on host `0.0.0.0` and port `5001` with auto-reload enabled for development.
+    Note: Port 8000 is used by ChromaDB, so backend uses 5001.
     """
     import uvicorn
     logger.info("Starting DSIMON Chat Engine...")
-    uvicorn.run(app, host="0.0.0.0", port=5000, reload=True)
+    uvicorn.run("app:app", host="0.0.0.0", port=5001, reload=True)
     

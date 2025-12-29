@@ -75,7 +75,7 @@ class EvaluationConfig:
     chatbot_name: str = "RAGEvaluator"
     max_retries: int = 3
     timeout: int = 300
-    similarity_top_k: int = 5
+    similarity_top_k: int = 1
     chunk_size: int = 1024
     chunk_overlap: int = 40
 

@@ -23,14 +23,10 @@ ACCEPTED_FILE_TYPES = [
     "txt", "csv", "htm", "html", "pdf", "json", "doc", "docx", "pptx"
 ]
 
-GROQ_MODELS = [
-    "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b",
-    "llama-3.1-8b-instant",
-    "llama-3.3-70b-versatile",
-]
+# Local Ollama model being used
+LOCAL_MODEL = "qwen2:0.5b"
 
-DEFAULT_BACKEND_URL = os.environ.get("RAG_BACKEND_URL", "http://localhost:5000")
+DEFAULT_BACKEND_URL = os.environ.get("RAG_BACKEND_URL", "http://localhost:5001")
 
 def ensure_chat_uid() -> str:
     """
@@ -143,7 +139,7 @@ with st.sidebar:
         else:
             st.error("Backend not reachable")
             st.code(details)
-    model = st.selectbox("Model", GROQ_MODELS, index=3)
+    st.info(f"**Model:** {LOCAL_MODEL} (Local Ollama)")
     chatbot_name = st.text_input("Chatbot name (optional)", value="DSIMONAssistant")
     if st.button("Clear chat history"):
         st.session_state.messages = []
@@ -195,7 +191,7 @@ if user_prompt:
         accumulated = ""
         payload = {
             "query": user_prompt.strip(),
-            "model": model,
+            "model": LOCAL_MODEL,  # Always use local model
             "chat_uid": chat_uid,
             "chatbot_name": chatbot_name.strip(),
         }

@@ -968,3 +968,477 @@ openai.APIConnectionError: Connection error.
 2025-08-31 19:19:18 - src.loghandler - INFO - Retrieving chat memory...
 2025-08-31 19:19:18 - src.loghandler - INFO - Starting response stream...
 
+2025-12-28 15:11:45 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 15:12:50 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 15:13:04 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 15:13:06 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 15:14:11 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 15:14:11 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 15:17:06 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 15:17:06 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:25:48 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:25:48 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:26:15 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:26:15 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:26:19 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:26:37 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:27:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:28:10 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:28:10 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:36:48 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:36:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:37:15 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:37:32 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:38:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:38:54 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:39:39 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:39:46 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:39:48 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:39:48 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:45:45 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:45:45 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:47:27 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:47:27 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:53:03 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:53:03 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:53:05 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:54:06 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 16:54:39 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 16:54:39 - src.loghandler - INFO - Embedding 12 docs for 6a6812cd-2bf8-409a-bca9-f1b399b72ee3
+2025-12-28 16:54:39 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-6a6812cd-2bf8-409a-bca9-f1b399b72ee3-embeddings
+2025-12-28 16:54:40 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-6a6812cd-2bf8-409a-bca9-f1b399b72ee3-embeddings
+2025-12-28 16:54:41 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-6a6812cd-2bf8-409a-bca9-f1b399b72ee3-embeddings
+2025-12-28 16:54:41 - src.loghandler - ERROR - Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 156, in _connect
+    stream = stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 154, in start_tls
+    with map_exceptions(exc_map):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.14_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [SSL] record layer failure (_ssl.c:1016)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/api/client.py", line 122, in get_user_identity
+    return self._server.get_user_identity()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/telemetry/opentelemetry/__init__.py", line 150, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/api/fastapi.py", line 223, in get_user_identity
+    return UserIdentity(**self._make_request("get", "/auth/identity"))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/api/fastapi.py", line 128, in _make_request
+    response = self._session.request(method, url, **cast(Any, kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/opt/homebrew/Cellar/python@3.11/3.11.14_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [SSL] record layer failure (_ssl.c:1016)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 106, in init_chroma
+    chroma_client = chromadb.HttpClient(
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/__init__.py", line 295, in HttpClient
+    return ClientCreator(tenant=tenant, database=database, settings=settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/api/client.py", line 75, in __init__
+    user_identity = self.get_user_identity()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/chromadb/api/client.py", line 124, in get_user_identity
+    raise ValueError(
+ValueError: Could not connect to a Chroma server. Are you sure it is running?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 130, in generate_and_store_embeddings
+    chroma_collection = init_chroma(collection_name, task="create")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/decorator.py", line 235, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/retry/api.py", line 73, in retry_decorator
+    return __retry_internal(partial(f, *args, **kwargs), exceptions, tries, delay, max_delay, backoff, jitter,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/retry/api.py", line 33, in __retry_internal
+    return f()
+           ^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 111, in init_chroma
+    raise ChromaConnectionError(str(e))
+src.exceptions.ChromaConnectionError: Could not connect to a Chroma server. Are you sure it is running?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/app.py", line 94, in process
+    await EmbeddingUtils().generate_and_store_embeddings(chat_uid, documents)
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 146, in generate_and_store_embeddings
+    raise EmbeddingError(f"Embedding generation failed: {e}")
+src.exceptions.EmbeddingError: Embedding generation failed: Could not connect to a Chroma server. Are you sure it is running?
+
+2025-12-28 16:55:24 - src.loghandler - INFO - Chat engine started for conversation 6a6812cd-2bf8-409a-bca9-f1b399b72ee3
+2025-12-28 16:55:24 - src.loghandler - INFO - The user's query is: Hi
+2025-12-28 16:57:15 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:57:32 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:57:40 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:58:21 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:58:21 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 16:58:23 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 16:58:45 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 16:58:47 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 16:58:47 - src.loghandler - INFO - Embedding 12 docs for 68d34e39-d801-48fe-b550-c09b681bcc14
+2025-12-28 16:58:47 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-68d34e39-d801-48fe-b550-c09b681bcc14-embeddings
+2025-12-28 16:58:47 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 16:58:51 - src.loghandler - INFO - Stored embeddings for dsimon-68d34e39-d801-48fe-b550-c09b681bcc14-embeddings
+2025-12-28 16:58:58 - src.loghandler - INFO - Chat engine started for conversation 68d34e39-d801-48fe-b550-c09b681bcc14
+2025-12-28 16:58:58 - src.loghandler - INFO - The user's query is: Hi
+2025-12-28 17:09:56 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:10:00 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:10:15 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:10:24 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:10:41 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:10:41 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 17:10:44 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:11:10 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:11:12 - src.loghandler - ERROR - Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/llama_index/readers/file/docs/base.py", line 115, in load_data
+    import docx2txt
+ModuleNotFoundError: No module named 'docx2txt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/llama_index/core/readers/file/base.py", line 581, in load_file
+    docs = reader.load_data(input_file, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/llama_index/readers/file/docs/base.py", line 117, in load_data
+    raise ImportError(
+ImportError: docx2txt is required to read Microsoft Word files: `pip install docx2txt`
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/app.py", line 93, in process
+    documents = SimpleDirectoryReader(temp_dir).load_data()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/llama_index/core/readers/file/base.py", line 746, in load_data
+    SimpleDirectoryReader.load_file(
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/rag.venv/lib/python3.11/site-packages/llama_index/core/readers/file/base.py", line 585, in load_file
+    raise ImportError(str(e))
+ImportError: docx2txt is required to read Microsoft Word files: `pip install docx2txt`
+
+2025-12-28 17:11:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:12:09 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:12:10 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:12:10 - src.loghandler - INFO - Embedding 1 docs for 2147f851-6e3c-49ec-9931-cbea9e2b4141
+2025-12-28 17:12:10 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-2147f851-6e3c-49ec-9931-cbea9e2b4141-embeddings
+2025-12-28 17:12:10 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:13:26 - src.loghandler - INFO - Stored embeddings for dsimon-2147f851-6e3c-49ec-9931-cbea9e2b4141-embeddings
+2025-12-28 17:16:13 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:16:14 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:16:14 - src.loghandler - INFO - Embedding 1 docs for eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e
+2025-12-28 17:16:14 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e-embeddings
+2025-12-28 17:16:14 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:16:17 - src.loghandler - INFO - Stored embeddings for dsimon-eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e-embeddings
+2025-12-28 17:16:40 - src.loghandler - INFO - Chat engine started for conversation eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e
+2025-12-28 17:16:40 - src.loghandler - INFO - The user's query is: Hi
+2025-12-28 17:16:40 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:16:40 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:16:40 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e-embeddings
+2025-12-28 17:16:40 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:21:40 - src.loghandler - INFO - Chat engine started for conversation eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e
+2025-12-28 17:21:40 - src.loghandler - INFO - The user's query is: What are the factors that influence drug response?
+2025-12-28 17:21:40 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:21:40 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:21:40 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-eabd4aec-f3dc-47dc-8dd4-8e6f4e6c571e-embeddings
+2025-12-28 17:21:40 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:30:31 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:35:26 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:35:26 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 17:35:28 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:35:56 - src.loghandler - INFO - Chat engine started for conversation ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:35:56 - src.loghandler - INFO - The user's query is: Hi
+2025-12-28 17:35:56 - src.loghandler - INFO - LLM client initialized and cached
+2025-12-28 17:35:56 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:35:56 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463-embeddings
+2025-12-28 17:35:56 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:35:56 - src.loghandler - ERROR - Error: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 177, in retrieve_embeddings
+    raise ChromaCollectionError(f"No embeddings found for {chat_uid}")
+src.exceptions.ChromaCollectionError: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 216, in generate_response
+    index, index_size = await embed_utils.retrieve_embeddings(chat_uid)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 190, in retrieve_embeddings
+    raise ChromaCollectionError(str(e))
+src.exceptions.ChromaCollectionError: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+
+2025-12-28 17:35:56 - src.loghandler - ERROR - Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 177, in retrieve_embeddings
+    raise ChromaCollectionError(f"No embeddings found for {chat_uid}")
+src.exceptions.ChromaCollectionError: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 216, in generate_response
+    index, index_size = await embed_utils.retrieve_embeddings(chat_uid)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 190, in retrieve_embeddings
+    raise ChromaCollectionError(str(e))
+src.exceptions.ChromaCollectionError: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/app.py", line 144, in generate
+    response = await generate_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 252, in generate_response
+    raise ChatEngineError(str(e))
+src.exceptions.ChatEngineError: No embeddings found for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+
+2025-12-28 17:36:08 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:36:09 - src.loghandler - INFO - Embedding 1 docs for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:36:09 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463-embeddings
+2025-12-28 17:36:09 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:36:13 - src.loghandler - INFO - Stored embeddings for dsimon-ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463-embeddings
+2025-12-28 17:36:17 - src.loghandler - INFO - Chat engine started for conversation ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:36:17 - src.loghandler - INFO - The user's query is: Hi
+2025-12-28 17:36:17 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463-embeddings
+2025-12-28 17:36:17 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:36:17 - src.loghandler - INFO - Cached index for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:40:04 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:40:04 - src.loghandler - INFO - Chat engine started for conversation ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:40:04 - src.loghandler - INFO - The user's query is: On a list, give me the factors that influence drug response
+2025-12-28 17:40:04 - src.loghandler - INFO - Processing query: On a list, give me the factors that influence drug...
+2025-12-28 17:40:04 - src.loghandler - INFO - Initializing LLM client...
+2025-12-28 17:40:04 - src.loghandler - INFO - LLM client initialized and cached
+2025-12-28 17:40:04 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 17:40:04 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:40:04 - src.loghandler - INFO - Retrieving index for chat_uid: ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:40:04 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463-embeddings
+2025-12-28 17:40:04 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:40:04 - src.loghandler - INFO - Cached index for ba3c92c9-04fe-4ca4-bd5f-f1d1b3079463
+2025-12-28 17:40:04 - src.loghandler - INFO - Index retrieved: 6 documents
+2025-12-28 17:40:04 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 17:40:05 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 17:40:06 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 17:44:49 - src.loghandler - INFO - Stream completed: 202 tokens total
+2025-12-28 17:44:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:44:54 - src.loghandler - INFO - Chat engine started for conversation 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:44:54 - src.loghandler - INFO - The user's query is: hi
+2025-12-28 17:44:54 - src.loghandler - INFO - Processing query: hi...
+2025-12-28 17:44:54 - src.loghandler - INFO - Initializing LLM client...
+2025-12-28 17:44:54 - src.loghandler - INFO - LLM client initialized and cached
+2025-12-28 17:44:54 - src.loghandler - INFO - Simple conversational query detected - using direct LLM (no RAG)
+2025-12-28 17:44:54 - src.loghandler - INFO - Calling llm.stream_complete...
+2025-12-28 17:44:54 - src.loghandler - INFO - Got response stream, iterating...
+2025-12-28 17:45:13 - src.loghandler - INFO - Direct LLM stream completed
+2025-12-28 17:46:18 - src.loghandler - INFO - Chat engine started for conversation 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:46:18 - src.loghandler - INFO - The user's query is: I want to attach a couple files for you to help me with. Can I go ahead?
+2025-12-28 17:46:18 - src.loghandler - INFO - Processing query: I want to attach a couple files for you to help me...
+2025-12-28 17:46:18 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 17:46:18 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:46:18 - src.loghandler - INFO - Retrieving index for chat_uid: 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:46:18 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-8e52d24c-d7cc-49d4-98fc-e23a3e889554-embeddings
+2025-12-28 17:46:18 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:46:18 - src.loghandler - ERROR - Error: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 177, in retrieve_embeddings
+    raise ChromaCollectionError(f"No embeddings found for {chat_uid}")
+src.exceptions.ChromaCollectionError: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 261, in generate_response
+    index, index_size = await embed_utils.retrieve_embeddings(chat_uid)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 190, in retrieve_embeddings
+    raise ChromaCollectionError(str(e))
+src.exceptions.ChromaCollectionError: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+
+2025-12-28 17:46:18 - src.loghandler - ERROR - Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 177, in retrieve_embeddings
+    raise ChromaCollectionError(f"No embeddings found for {chat_uid}")
+src.exceptions.ChromaCollectionError: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 261, in generate_response
+    index, index_size = await embed_utils.retrieve_embeddings(chat_uid)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 190, in retrieve_embeddings
+    raise ChromaCollectionError(str(e))
+src.exceptions.ChromaCollectionError: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/app.py", line 144, in generate
+    response = await generate_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/MAC/Desktop/RAG/RAG-deepdive/src/helpers.py", line 306, in generate_response
+    raise ChatEngineError(str(e))
+src.exceptions.ChatEngineError: No embeddings found for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+
+2025-12-28 17:46:41 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:46:42 - src.loghandler - INFO - Embedding 1 docs for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:46:42 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-8e52d24c-d7cc-49d4-98fc-e23a3e889554-embeddings
+2025-12-28 17:46:42 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:46:45 - src.loghandler - INFO - Stored embeddings for dsimon-8e52d24c-d7cc-49d4-98fc-e23a3e889554-embeddings
+2025-12-28 17:47:01 - src.loghandler - INFO - Chat engine started for conversation 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:47:01 - src.loghandler - INFO - The user's query is: What are natural insecticides?
+2025-12-28 17:47:01 - src.loghandler - INFO - Processing query: What are natural insecticides?...
+2025-12-28 17:47:01 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 17:47:01 - src.loghandler - INFO - Retrieving index for chat_uid: 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:47:01 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-8e52d24c-d7cc-49d4-98fc-e23a3e889554-embeddings
+2025-12-28 17:47:01 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:47:01 - src.loghandler - INFO - Cached index for 8e52d24c-d7cc-49d4-98fc-e23a3e889554
+2025-12-28 17:47:01 - src.loghandler - INFO - Index retrieved: 4 documents
+2025-12-28 17:47:01 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 17:47:01 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 17:47:02 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 17:52:09 - src.loghandler - INFO - Stream completed: 444 tokens total
+2025-12-28 17:56:54 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:56:54 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 17:56:55 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 17:57:29 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 17:57:29 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 17:57:29 - src.loghandler - INFO - Embedding 1 docs for 7de097e3-03b1-48f7-893c-ed1753696165
+2025-12-28 17:57:29 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-7de097e3-03b1-48f7-893c-ed1753696165-embeddings
+2025-12-28 17:57:29 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:57:34 - src.loghandler - INFO - Stored embeddings for dsimon-7de097e3-03b1-48f7-893c-ed1753696165-embeddings
+2025-12-28 17:57:49 - src.loghandler - INFO - Chat engine started for conversation 7de097e3-03b1-48f7-893c-ed1753696165
+2025-12-28 17:57:49 - src.loghandler - INFO - The user's query is: How does ADME relate to variability in drug response?
+2025-12-28 17:57:49 - src.loghandler - INFO - Processing query: How does ADME relate to variability in drug respon...
+2025-12-28 17:57:49 - src.loghandler - INFO - Initializing LLM client...
+2025-12-28 17:57:49 - src.loghandler - INFO - LLM client initialized and cached
+2025-12-28 17:57:49 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 17:57:49 - src.loghandler - INFO - Retrieving index for chat_uid: 7de097e3-03b1-48f7-893c-ed1753696165
+2025-12-28 17:57:49 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-7de097e3-03b1-48f7-893c-ed1753696165-embeddings
+2025-12-28 17:57:49 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 17:57:49 - src.loghandler - INFO - Cached index for 7de097e3-03b1-48f7-893c-ed1753696165
+2025-12-28 17:57:49 - src.loghandler - INFO - Index retrieved: 15 documents
+2025-12-28 17:57:49 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 17:57:49 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 17:57:49 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 18:00:47 - src.loghandler - INFO - Stream completed: 384 tokens total
+2025-12-28 18:02:57 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:03:36 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:04:33 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:04:44 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:10:44 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:10:53 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:03 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:14 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:17 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:19 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:23 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:11:44 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:32:16 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:32:34 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:33:07 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:33:07 - src.loghandler - INFO - Starting DSIMON Chat Engine...
+2025-12-28 18:33:09 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-28 18:33:42 - src.loghandler - INFO - Uploaded 1 files.
+2025-12-28 18:33:43 - src.loghandler - INFO - Local Embedding model initialized: nomic-embed-text
+2025-12-28 18:33:43 - src.loghandler - INFO - Embedding 1 docs for 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:33:43 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-1969d8af-e63c-443e-9b25-af0e14667975-embeddings
+2025-12-28 18:33:43 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 18:33:48 - src.loghandler - INFO - Stored embeddings for dsimon-1969d8af-e63c-443e-9b25-af0e14667975-embeddings
+2025-12-28 18:33:48 - src.loghandler - INFO - Cleared cache for chat_uid: 1969d8af-e63c-443e-9b25-af0e14667975 (0 entries)
+2025-12-28 18:34:12 - src.loghandler - INFO - Chat engine started for conversation 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:34:12 - src.loghandler - INFO - The user's query is: What are the simple differences between pilot plant and scale up?
+2025-12-28 18:34:12 - src.loghandler - INFO - Processing query: What are the simple differences between pilot plan...
+2025-12-28 18:34:12 - src.loghandler - INFO - Initializing LLM client...
+2025-12-28 18:34:12 - src.loghandler - INFO - LLM client initialized and cached
+2025-12-28 18:34:12 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 18:34:12 - src.loghandler - INFO - Retrieving index for chat_uid: 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:34:12 - src.loghandler - INFO - Connecting to ChromaDB: dsimon-1969d8af-e63c-443e-9b25-af0e14667975-embeddings
+2025-12-28 18:34:12 - src.loghandler - INFO - ChromaDB config: host=localhost, port=8000, ssl=False
+2025-12-28 18:34:12 - src.loghandler - INFO - Cached index for 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:34:12 - src.loghandler - INFO - Index retrieved: 7 documents
+2025-12-28 18:34:12 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 18:34:12 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 18:34:12 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 18:34:23 - src.loghandler - INFO - Cached response for query: What are the simple differences between pilot plan...
+2025-12-28 18:34:23 - src.loghandler - INFO - Stream completed: 339 tokens total (cached)
+2025-12-28 18:37:05 - src.loghandler - INFO - Chat engine started for conversation 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:37:05 - src.loghandler - INFO - The user's query is: What are the significance of pilot plant?
+2025-12-28 18:37:05 - src.loghandler - INFO - Processing query: What are the significance of pilot plant?...
+2025-12-28 18:37:05 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 18:37:05 - src.loghandler - INFO - Retrieving index for chat_uid: 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:37:05 - src.loghandler - INFO - Using cached index for 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 18:37:05 - src.loghandler - INFO - Index retrieved: 7 documents
+2025-12-28 18:37:05 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 18:37:05 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 18:37:05 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 18:37:10 - src.loghandler - INFO - Cached response for query: What are the significance of pilot plant?...
+2025-12-28 18:37:10 - src.loghandler - INFO - Stream completed: 158 tokens total (cached)
+2025-12-28 23:27:54 - src.loghandler - INFO - Chat engine started for conversation 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 23:27:54 - src.loghandler - INFO - The user's query is: How do I start a pilot test if I want to?
+2025-12-28 23:27:54 - src.loghandler - INFO - Processing query: How do I start a pilot test if I want to?...
+2025-12-28 23:27:54 - src.loghandler - INFO - RAG path: Loading embeddings and index...
+2025-12-28 23:27:54 - src.loghandler - INFO - Retrieving index for chat_uid: 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 23:27:54 - src.loghandler - INFO - Using cached index for 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-28 23:27:54 - src.loghandler - INFO - Index retrieved: 7 documents
+2025-12-28 23:27:54 - src.loghandler - INFO - Creating chat engine...
+2025-12-28 23:27:54 - src.loghandler - INFO - Starting stream_chat...
+2025-12-28 23:27:56 - src.loghandler - INFO - stream_chat returned, starting token stream...
+2025-12-28 23:28:09 - src.loghandler - INFO - Cached response for query: How do I start a pilot test if I want to?...
+2025-12-28 23:28:09 - src.loghandler - INFO - Stream completed: 419 tokens total (cached)
+2025-12-29 00:00:18 - src.loghandler - INFO - Chat engine started for conversation 1969d8af-e63c-443e-9b25-af0e14667975
+2025-12-29 00:00:18 - src.loghandler - INFO - The user's query is: How do I start a pilot test if I want to?
+2025-12-29 00:00:18 - src.loghandler - INFO - Processing query: How do I start a pilot test if I want to?...
+2025-12-29 00:00:18 - src.loghandler - INFO - Cache HIT for query: How do I start a pilot test if I want to?...
+2025-12-29 01:33:14 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
+2025-12-29 01:33:28 - src.loghandler - INFO - Platform: macOS-26.0.1-arm64-arm-64bit
